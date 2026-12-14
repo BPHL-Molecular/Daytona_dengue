@@ -6,7 +6,7 @@ intro_text: >
 
 report_header_info:
   - Pipeline: "Daytona Dengue (https://github.com/BPHL-Molecular/Daytona_dengue)"
-  - Version: "v1.0.0"
+  - Version: "v1.1.0"
   - Contact: "bphl-sebioinformatics@flhealth.gov"
   - Laboratory: "Florida Bureau of Public Health Laboratories"
 
