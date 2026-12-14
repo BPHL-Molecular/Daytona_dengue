@@ -6,7 +6,7 @@ process vadr_download {
 
     script:
     """
-    wget https://ftp.ncbi.nlm.nih.gov/pub/nawrocki/vadr-models/flaviviridae/CURRENT/vadr-models-flavi-1.2-1.tar.gz
+    wget https://ftp.ncbi.nlm.nih.gov/pub/nawrocki/vadr-models/flaviviridae/1.2-1/vadr-models-flavi-1.2-1.tar.gz
     tar -xf vadr-models-flavi-1.2-1.tar.gz
     rm vadr-models-flavi-1.2-1.tar.gz
     """

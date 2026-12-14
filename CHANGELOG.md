@@ -4,7 +4,7 @@ All notable changes to the Daytona Dengue pipeline will be documented in this fi
 
 ---
 
-## [Unreleased]
+## [v1.1.0] - VADR review assemblies and model download fix
 
 ### Added
 
@@ -16,6 +16,11 @@ All notable changes to the Daytona Dengue pipeline will be documented in this fi
 - `modules/vadr.nf` - VADR PASS consensus sequences are published to `assemblies_qc_pass/pass/`
 - `bin/qc_gate.py` - `<sample>_qc.tsv` has a third column, `percent_genome_cov_assembled`, which
   `daytona_dengue.nf` carries into `meta.pct_assembled` for the VADR review gate
+
+### Fixed
+
+- `modules/vadr.nf` - `vadr_download` fetches `vadr-models-flavi-1.2-1.tar.gz` from the versioned
+  `flaviviridae/1.2-1/` directory; NCBI's `CURRENT/` now holds only 1.7-3, which returned a 404
 
 ---
 
